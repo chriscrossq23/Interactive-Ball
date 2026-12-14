@@ -73,3 +73,11 @@ void mouseDetection() {
     vy=speed*sin(dir);
   }
 }
+
+void mousePressed() {
+  if (mouseButton==LEFT)
+    size = size + 10;
+
+  if (mouseButton==RIGHT && size>10) //prevents ball from being 0 pixels
+    size = size - 10;
+}
